@@ -1,4 +1,4 @@
-const CACHE_NAME = "simpati-pwa-v2";
+const CACHE_NAME = "simpati-pwa-v1";
 self.addEventListener("install", function(event) {
   self.skipWaiting();
 });
